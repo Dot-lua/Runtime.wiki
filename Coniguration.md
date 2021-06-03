@@ -13,7 +13,7 @@ Checks if the Runtime is running the latest release
 
 Default: Your runtime version
 
-Is the stored runtime version
+Is the stored runtime version<br>
 DO NOT CHANGE
 
 ## LastGotten
