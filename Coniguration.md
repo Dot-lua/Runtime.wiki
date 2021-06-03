@@ -25,7 +25,7 @@ Default: Last time the remote version was gotten in seconds
 {
     "Tag-Version": "69.69.69",
     "GetRemote": true,
-    "_comment": "DONT CHANGE THIS!!!",
+    "_comment": "Read https://github.com/Dot-lua/Runtime/wiki/Coniguration First!",
     "NotCorrected": true,
     "LastGotten": 1622710529
 }
