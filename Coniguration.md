@@ -1,0 +1,32 @@
+# Location
+Your Config is located at `c:/SomeFolder/Dot-Lua/Config/`
+
+# VersionData.json
+
+## GetRemote
+
+Default: true
+
+Checks if the Runtime is running the latest release
+
+## Tag-Version
+
+Default: Your runtime version
+
+Is the stored runtime version
+DO NOT CHANGE
+
+## LastGotten
+
+Default: Last time the remote version was gotten in seconds
+
+# Raw
+```
+{
+    "Tag-Version": "69.69.69",
+    "GetRemote": true,
+    "_comment": "DONT CHANGE THIS!!!",
+    "NotCorrected": true,
+    "LastGotten": 1622710529
+}
+```
