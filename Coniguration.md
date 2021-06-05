@@ -30,3 +30,20 @@ Default: Last time the remote version was gotten in seconds
     "LastGotten": 1622710529
 }
 ```
+
+# Development.json
+
+## Debug
+
+Default: false
+
+if set to true
+the `runtime logger` will output
+a LOT of debug
+
+# Raw
+```
+{
+    "Debug": true
+}
+```
