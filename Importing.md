@@ -1,6 +1,6 @@
-For importing we use `import(Path)`
+For importing we use `Import(Path)`
 
 Examples are:<br>
-`import("ga.corebyte.package")`<br>
-`import("ga.corebyte.package.Main")`<br>
-`import("ga.corebyte.package.somefolder.Main")`<br>
+`Import("ga.corebyte.package")`<br>
+`Import("ga.corebyte.package.Main")`<br>
+`Import("ga.corebyte.package.somefolder.Main")`<br>
