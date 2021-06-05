@@ -44,6 +44,6 @@ a LOT of debug
 # Raw
 ```
 {
-    "Debug": true
+    "Debug": false
 }
 ```
